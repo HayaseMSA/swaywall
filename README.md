@@ -1,5 +1,7 @@
 # SwayWall
 
+![Tangkapan layar SwayWall: beranda, editor Bentuk, dan editor Ayun](docs/screenshots.jpg)
+
 Aplikasi live wallpaper Android ringan dalam 5 bahasa (Indonesia, English,
 日本語, Русский, Español), ditulis native Java tanpa AndroidX. Ukuran APK
 sekitar 54 KB dan tidak meminta izin internet maupun galeri; foto dipilih
