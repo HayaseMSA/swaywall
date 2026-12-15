@@ -19,7 +19,9 @@ import android.graphics.PorterDuffXfermode;
 import android.graphics.RectF;
 import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.provider.MediaStore;
 import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.animation.DecelerateInterpolator;
@@ -462,10 +464,32 @@ public class MainActivity extends Activity {
     }
 
     private void pickPhoto() {
-        Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-        i.setType("image/*");
-        i.addCategory(Intent.CATEGORY_OPENABLE);
+        // Langsung tampilkan isi galeri, bukan pemilih aplikasi File/ZArchiver
+        // (ACTION_OPEN_DOCUMENT memunculkan chooser itu di ColorOS).
+        // Android 13+: photo picker sistem. Di bawahnya: ACTION_PICK ke
+        // MediaStore gambar agar aplikasi Galeri yang terbuka.
+        if (Build.VERSION.SDK_INT >= 33) {
+            try {
+                Intent i = new Intent(MediaStore.ACTION_PICK_IMAGES);
+                i.setType("image/*");
+                startActivityForResult(i, REQ_PHOTO);
+                return;
+            } catch (Exception e) {
+                // photo picker tidak tersedia, lanjut ke cara berikutnya
+            }
+        }
         try {
+            Intent i = new Intent(Intent.ACTION_PICK);
+            i.setDataAndType(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, "image/*");
+            startActivityForResult(i, REQ_PHOTO);
+            return;
+        } catch (Exception e) {
+            // tidak ada aplikasi galeri yang menangani, lanjut ke fallback
+        }
+        try {
+            Intent i = new Intent(Intent.ACTION_GET_CONTENT);
+            i.setType("image/*");
+            i.addCategory(Intent.CATEGORY_OPENABLE);
             startActivityForResult(i, REQ_PHOTO);
         } catch (Exception e) {
             toast("Tidak ada aplikasi pemilih foto di ponsel ini.");
