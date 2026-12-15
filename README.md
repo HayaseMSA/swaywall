@@ -10,6 +10,13 @@ lewat pemilih foto sistem atau aplikasi galeri.
 Versi sumber terbaru: **2.3**. APK versi terbit tersedia di halaman
 [Releases](https://github.com/HayaseMSA/swaywall/releases).
 
+> **English summary:** SwayWall is a lightweight Android live wallpaper
+> (about 54 KB, no internet or gallery permission, 5 languages, Android 8.0+).
+> **Shape mode** shows your photo inside a shape on a matching background and
+> expands it to full screen when you unlock. **Sway mode** lets you mark an
+> area of the photo so it stretches and sways with your phone's tilt.
+> Download the APK from [Releases](https://github.com/HayaseMSA/swaywall/releases).
+
 ## Fitur
 
 - **Bentuk** — foto tampil di dalam 6 pilihan bentuk di atas latar warna
