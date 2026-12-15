@@ -1,5 +1,7 @@
 # SwayWall
 
+[English](README.en.md) · [Bahasa Indonesia](README.md)
+
 ![Tangkapan layar SwayWall: beranda, editor Bentuk, dan editor Ayun](docs/screenshots.jpg)
 
 Aplikasi live wallpaper Android ringan dalam 5 bahasa (Indonesia, English,
