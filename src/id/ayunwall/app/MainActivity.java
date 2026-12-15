@@ -627,7 +627,7 @@ public class MainActivity extends Activity {
         panel.setPadding(dp(8), dp(6), dp(8), dp(8));
         panel.setBackground(rounded(SURFACE, 18));
 
-        // baris alat bisa digeser menyamping seperti DropWall; lima terdepan:
+        // baris alat bisa digeser menyamping; lima terdepan:
         // Kuas, Penghapus, Geser, Undo, Zoom
         HorizontalScrollView toolScroll = new HorizontalScrollView(this);
         toolScroll.setHorizontalScrollBarEnabled(false);

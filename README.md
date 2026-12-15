@@ -41,12 +41,6 @@ Sesuaikan path di `build.sh`, lalu jalankan:
 APK hasil build ada di folder di atas folder proyek. Kunci penandatanganan
 debug dibuat otomatis saat build pertama dan tidak ikut di repo ini.
 
-## Catatan
-
-Implementasi orisinal yang terinspirasi konsep live wallpaper bentuk dan
-ayunan. Tidak berafiliasi dengan DropWall, Google Pixel, maupun OriginOS,
-dan tidak memuat kode atau aset dari aplikasi lain.
-
 ## Lisensi
 
 [MIT](LICENSE) © 2026 HayaseMSA.
