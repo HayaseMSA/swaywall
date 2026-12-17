@@ -21,11 +21,11 @@ Versi sumber terbaru: **2.3**. APK versi terbit tersedia di halaman
 
 ## Fitur
 
-- **Bentuk** — foto tampil di dalam 6 pilihan bentuk di atas latar warna
+- **Bentuk**: foto tampil di dalam 6 pilihan bentuk di atas latar warna
   senada, lalu mengembang memenuhi layar saat kunci dibuka.
-- **Ayun** — tandai area foto dengan kuas, penghapus, atau tongkat;
+- **Ayun**: tandai area foto dengan kuas, penghapus, atau tongkat;
   area itu meregang dan bergoyang mengikuti kemiringan ponsel.
-- Editor model ibisPaint: halaman terkunci, baris alat bisa digeser,
+- Editor: halaman terkunci, baris alat bisa digeser,
   undo, alat geser layar, zoom cubit, dan warna penanda bisa diganti.
 - Berhenti saat layar mati atau mode hemat daya aktif.
 

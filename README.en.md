@@ -14,11 +14,11 @@ Latest source version: **2.3**. Published APKs are on the
 
 ## Features
 
-- **Shape** — your photo sits inside one of 6 shapes on a matching
+- **Shape**: your photo sits inside one of 6 shapes on a matching
   background, then expands to fill the screen when you unlock.
-- **Sway** — mark an area of the photo with a brush, eraser, or wand;
+- **Sway**: mark an area of the photo with a brush, eraser, or wand;
   that area stretches and sways with your phone's tilt.
-- ibisPaint-style editor: locked page, scrollable tool row, undo,
+- Editor: locked page, scrollable tool row, undo,
   pan tool, pinch zoom, and changeable marker color.
 - Stops when the screen is off or battery saver is on.
 
